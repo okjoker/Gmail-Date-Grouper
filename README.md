@@ -1,7 +1,7 @@
 # Gmail Date Grouper
 
 A Chrome extension that injects collapsible date group headers into Gmail's
-inbox view — rows like **Today**, **Sep 3**, **Aug 28** act as section dividers
+inbox view — where dates act as section dividers
 you can collapse and expand.
 
 The extension is entirely local. It makes **no network requests**, uses no
